@@ -186,6 +186,11 @@
     encoder_init();
 #endif
 
+#if MAX7219_WCO_ENABLE
+    extern void max7219_wco_init (void);
+    max7219_wco_init();
+#endif
+
     extern void my_plugin_init (void);
     my_plugin_init();
 
